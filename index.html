@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VENOM // Access Portal</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="goo-field"></div>
+<div class="grain"></div>
+
+<div class="container-fluid p-0">
+  <div class="row g-0 auth-shell">
+
+    <div class="col-lg-6 brand-pane">
+      <div class="symbiote-blob" style="width:340px;height:340px;top:-60px;left:-80px;"></div>
+      <div class="symbiote-blob" style="width:220px;height:220px;bottom:-40px;right:10%;animation-delay:-3s;"></div>
+
+      <span class="eyebrow">Classified &middot; Klyntar Files</span>
+      <h1 class="font-fang fang-title drip-text mt-3">
+        WE ARE<br><span class="accent">VENOM</span>
+      </h1>
+      <p class="tagline">
+        An alien symbiote from the hive‑planet Klyntar, seeking a worthy host to
+        share a body and a mind. The bond is not control — it's a partnership.
+        Two voices, one purpose: protect what the host cannot protect alone.
+      </p>
+
+      <div class="lore-list">
+        <div><span>01</span><small>Origin: Klyntar</small></div>
+        <div><span>02</span><small>Instinct: Protect</small></div>
+        <div><span>03</span><small>Bond: Symbiotic</small></div>
+      </div>
+
+      <img src="goo-hero.svg" alt="" class="brand-art d-none d-md-block" aria-hidden="true">
+    </div>
+
+    <div class="col-lg-6 auth-pane">
+      <div class="auth-card">
+
+        <div class="mb-4 text-center">
+          <span class="eyebrow">Access Terminal</span>
+          <h2 class="font-fang drip-text mt-2" style="font-size:2rem;">SYMBIOTE&nbsp;ACCESS</h2>
+        </div>
+
+        <ul class="nav nav-pills symbiote-pills nav-fill" id="authTab" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="login-tab" data-bs-toggle="pill" data-bs-target="#login-pane" type="button" role="tab" aria-controls="login-pane" aria-selected="true">Log In</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="signup-tab" data-bs-toggle="pill" data-bs-target="#signup-pane" type="button" role="tab" aria-controls="signup-pane" aria-selected="false">Sign Up</button>
+          </li>
+        </ul>
+
+        <div class="tab-content" id="authTabContent">
+
+          <div class="tab-pane fade show active" id="login-pane" role="tabpanel" aria-labelledby="login-tab">
+            <form action="landing.html" method="get" novalidate>
+              <div class="mb-3">
+                <label for="loginId" class="form-label venom">Email or Username</label>
+                <input type="text" class="form-control venom" id="loginId" placeholder="eddie.brock@lifefoundation.com" required>
+              </div>
+              <div class="mb-3">
+                <label for="loginPass" class="form-label venom">Password</label>
+                <input type="password" class="form-control venom" id="loginPass" placeholder="••••••••" required>
+              </div>
+              <div class="form-check mb-4">
+                <input class="form-check-input venom" type="checkbox" id="rememberMe">
+                <label class="form-check-label" for="rememberMe">Remember this host</label>
+              </div>
+              <button type="submit" class="btn btn-symbiote w-100">Bond &amp; Log In</button>
+            </form>
+            <p class="auth-switch">No symbiote yet? <a href="#" data-switch-to="signup-tab">Sign up here</a></p>
+          </div>
+
+          <div class="tab-pane fade" id="signup-pane" role="tabpanel" aria-labelledby="signup-tab">
+            <form action="landing.html" method="get" novalidate>
+              <div class="row">
+                <div class="col-sm-6 mb-3">
+                  <label for="firstName" class="form-label venom">First Name</label>
+                  <input type="text" class="form-control venom" id="firstName" placeholder="Eddie" required>
+                </div>
+                <div class="col-sm-6 mb-3">
+                  <label for="lastName" class="form-label venom">Last Name</label>
+                  <input type="text" class="form-control venom" id="lastName" placeholder="Brock" required>
+                </div>
+              </div>
+              <div class="mb-3">
+                <label for="gender" class="form-label venom">Gender</label>
+                <select class="form-select venom" id="gender" required>
+                  <option value="" selected disabled>Select gender</option>
+                  <option>Female</option>
+                  <option>Male</option>
+                  <option>Non-binary</option>
+                  <option>Prefer not to say</option>
+                </select>
+              </div>
+              <div class="mb-3">
+                <label for="signupEmail" class="form-label venom">Email Address</label>
+                <input type="email" class="form-control venom" id="signupEmail" placeholder="you@hostbody.com" required>
+              </div>
+              <div class="row">
+                <div class="col-sm-6 mb-3">
+                  <label for="signupPass" class="form-label venom">Password</label>
+                  <input type="password" class="form-control venom" id="signupPass" placeholder="••••••••" required>
+                </div>
+                <div class="col-sm-6 mb-3">
+                  <label for="confirmPass" class="form-label venom">Confirm Password</label>
+                  <input type="password" class="form-control venom" id="confirmPass" placeholder="••••••••" required>
+                </div>
+              </div>
+              <div class="form-check mb-4">
+                <input class="form-check-input venom" type="checkbox" id="agreeTerms" required>
+                <label class="form-check-label" for="agreeTerms">I agree to the Terms &amp; Conditions of the Bond</label>
+              </div>
+              <button type="submit" class="btn btn-symbiote w-100">Complete the Bond</button>
+            </form>
+            <p class="auth-switch">Already bonded? <a href="#" data-switch-to="login-tab">Log in here</a></p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

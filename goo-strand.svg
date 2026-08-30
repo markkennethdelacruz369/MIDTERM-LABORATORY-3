@@ -1,0 +1,41 @@
+<svg viewBox="0 0 560 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abstract dark liquid symbiote strand illustration">
+  <defs>
+    <linearGradient id="strandGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#39ff6a"/>
+      <stop offset="55%" stop-color="#124a26"/>
+      <stop offset="100%" stop-color="#4b2170"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#39ff6a" stop-opacity=".5"/>
+      <stop offset="100%" stop-color="#39ff6a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <circle cx="280" cy="220" r="230" fill="url(#glow2)"/>
+
+  <!-- braided strand mass -->
+  <path d="M120 60
+           C 220 20, 340 40, 380 130
+           C 420 220, 340 250, 380 330
+           C 420 410, 340 430, 360 500
+           C 375 555, 320 600, 260 590
+           C 200 580, 210 530, 160 520
+           C 100 508, 70 460, 90 400
+           C 55 380, 45 320, 80 280
+           C 45 250, 55 190, 100 160
+           C 70 120, 85 75, 120 60 Z"
+        fill="url(#strandGrad)" opacity=".92"/>
+
+  <path d="M150 120 C 220 100, 300 120, 320 180 C 340 240, 290 260, 310 310"
+        stroke="#050506" stroke-width="14" fill="none" opacity=".5" stroke-linecap="round"/>
+  <path d="M140 360 C 190 380, 230 420, 210 470"
+        stroke="#050506" stroke-width="10" fill="none" opacity=".45" stroke-linecap="round"/>
+
+  <!-- stray tendrils -->
+  <path d="M380 130 C 440 110, 470 60, 450 20" stroke="#39ff6a" stroke-width="3" fill="none" opacity=".4"/>
+  <path d="M90 400 C 40 410, 15 450, 30 495" stroke="#4b2170" stroke-width="4" fill="none" opacity=".45"/>
+  <path d="M260 590 C 250 615, 265 635, 300 636" stroke="#39ff6a" stroke-width="3" fill="none" opacity=".4"/>
+
+  <circle cx="450" cy="20" r="4" fill="#39ff6a" opacity=".7"/>
+  <circle cx="30" cy="495" r="4" fill="#39ff6a" opacity=".6"/>
+</svg>

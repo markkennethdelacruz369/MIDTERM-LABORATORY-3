@@ -1,0 +1,52 @@
+<svg viewBox="0 0 640 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abstract dark liquid symbiote splatter illustration">
+  <defs>
+    <radialGradient id="coreGlow" cx="42%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#39ff6a" stop-opacity=".95"/>
+      <stop offset="45%" stop-color="#0f5e2e" stop-opacity=".85"/>
+      <stop offset="100%" stop-color="#050506" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="dripGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#39ff6a"/>
+      <stop offset="100%" stop-color="#4b2170" stop-opacity=".2"/>
+    </linearGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <!-- core mass -->
+  <path d="M320 60
+           C 430 55, 520 120, 545 210
+           C 570 300, 545 360, 590 420
+           C 630 475, 580 540, 500 545
+           C 440 550, 420 500, 360 520
+           C 290 545, 220 560, 160 510
+           C 100 460, 120 400, 90 340
+           C 55 270, 90 190, 150 140
+           C 210 88, 260 65, 320 60 Z"
+        fill="url(#coreGlow)" opacity="0.9"/>
+
+  <!-- inner sheen -->
+  <path d="M300 130 C 370 120, 430 165, 440 225 C 450 285, 410 320, 430 370
+           C 445 405, 400 430, 360 415 C 320 400, 300 430, 260 415
+           C 210 395, 190 350, 210 305 C 175 270, 180 210, 225 175
+           C 250 155, 275 138, 300 130 Z"
+        fill="#050506" opacity="0.55"/>
+
+  <!-- drips -->
+  <path d="M180 500 C 175 545, 165 585, 178 630" stroke="url(#dripGrad)" stroke-width="10" fill="none" stroke-linecap="round" opacity=".8"/>
+  <path d="M260 525 C 258 560, 268 600, 250 636" stroke="url(#dripGrad)" stroke-width="6" fill="none" stroke-linecap="round" opacity=".65"/>
+  <path d="M420 530 C 430 565, 415 600, 432 632" stroke="url(#dripGrad)" stroke-width="8" fill="none" stroke-linecap="round" opacity=".7"/>
+  <path d="M480 500 C 500 530, 495 560, 515 590" stroke="url(#dripGrad)" stroke-width="5" fill="none" stroke-linecap="round" opacity=".5"/>
+
+  <!-- droplets -->
+  <circle cx="178" cy="636" r="6" fill="#39ff6a" opacity=".8"/>
+  <circle cx="250" cy="636" r="4" fill="#39ff6a" opacity=".6"/>
+  <circle cx="432" cy="632" r="5" fill="#39ff6a" opacity=".7"/>
+  <circle cx="515" cy="590" r="3.5" fill="#39ff6a" opacity=".5"/>
+
+  <!-- fine tendrils reaching out -->
+  <path d="M545 210 C 590 200, 615 170, 605 130" stroke="#39ff6a" stroke-width="3" fill="none" opacity=".4" filter="url(#soft)"/>
+  <path d="M90 340 C 55 330, 30 350, 25 390" stroke="#4b2170" stroke-width="4" fill="none" opacity=".45" filter="url(#soft)"/>
+  <path d="M360 520 C 380 555, 420 565, 450 555" stroke="#39ff6a" stroke-width="2.5" fill="none" opacity=".35" filter="url(#soft)"/>
+</svg>
